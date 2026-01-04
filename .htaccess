@@ -1,0 +1,4 @@
+RewriteEngine On
+
+# Mengarahkan error 404 ke file 404.html
+ErrorDocument 404 /stock_spare/404.php

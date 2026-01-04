@@ -1,0 +1,13 @@
+# Abaikan folder node_modules (jika ada, karena sangat berat)
+/node_modules
+
+# Abaikan folder upload (karena berisi foto user/data sampah)
+/uploads
+/assets/img/profile  (sesuaikan jika ada folder khusus foto profil)
+
+# File sistem operasi (sampah)
+.DS_Store
+Thumbs.db
+
+# (OPSIONAL) Sembunyikan Koneksi Database Asli
+# Jika Anda tidak ingin password database terlihat publik:
